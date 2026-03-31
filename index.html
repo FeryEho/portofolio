@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fery Febrianto | Project Manager & Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#1e293b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        :root {
+            scroll-padding-top: 4.5rem;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+        }
+
+        .nav-link.active { 
+            color: #3b82f6; 
+            font-weight: 700; 
+            position: relative;
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #3b82f6;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <!-- Logo -->
+                <a href="#home" class="text-xl font-bold tracking-tighter text-primary cursor-pointer hover:scale-105 transition-transform">FERY.DEV</a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8" id="nav-menu">
+                    <a href="#home" class="nav-link hover:text-primary transition duration-300">Beranda</a>
+                    <a href="#about" class="nav-link hover:text-primary transition duration-300">Tentang</a>
+                    <a href="#experience" class="nav-link hover:text-primary transition duration-300">Pengalaman</a>
+                    <a href="#skills" class="nav-link hover:text-primary transition duration-300">Keahlian</a>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <button id="theme-toggle" class="p-2 rounded-full bg-slate-100 dark:bg-slate-800 hover:ring-2 ring-primary transition" title="Ganti Tema">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+                    <!-- Mobile Menu Button -->
+                    <button class="md:hidden text-2xl" id="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 py-6 space-y-4 shadow-xl">
+            <a href="#home" class="block nav-link text-lg hover:text-primary transition">Beranda</a>
+            <a href="#about" class="block nav-link text-lg hover:text-primary transition">Tentang</a>
+            <a href="#experience" class="block nav-link text-lg hover:text-primary transition">Pengalaman</a>
+            <a href="#skills" class="block nav-link text-lg hover:text-primary transition">Keahlian</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 pb-20 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12 w-full">
+            <div class="flex-1 text-center md:text-left">
+                <h2 class="text-primary font-semibold mb-2">Halo, Nama Saya</h2>
+                <h1 class="text-5xl md:text-7xl font-bold mb-4 tracking-tight">Fery Febrianto</h1>
+                <h3 class="text-2xl md:text-3xl text-slate-500 dark:text-slate-400 mb-6 font-medium">Project Manager & Fullstack Developer</h3>
+                <p class="text-lg mb-8 max-w-xl text-slate-600 dark:text-slate-400">Berpengalaman lebih dari 7 tahun di bidang Teknologi Informasi, spesialis dalam pengelolaan proyek kompleks dan pengembangan aplikasi mobile inovatif.</p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <a href="mailto:feryehol@gmail.com" class="px-8 py-3 bg-primary text-white rounded-lg font-medium hover:bg-blue-600 transition shadow-lg shadow-primary/20">Kontak Saya</a>
+                    <a href="#experience" class="px-8 py-3 border border-slate-300 dark:border-slate-700 rounded-lg font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition">Lihat Pengalaman</a>
+                </div>
+            </div>
+            <div class="flex-1 relative">
+                <div class="w-64 h-64 md:w-80 md:h-80 mx-auto bg-primary rounded-2xl rotate-6 absolute -z-10 opacity-20"></div>
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=800&q=80" alt="Foto Profil Fery Febrianto" class="w-64 h-64 md:w-80 md:h-80 mx-auto object-cover rounded-2xl shadow-2xl border-4 border-white dark:border-slate-800">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-28 bg-slate-100 dark:bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center underline decoration-primary decoration-4 underline-offset-8">Tentang Saya</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 text-center md:text-left">
+                    <div class="text-primary text-5xl font-bold mb-2">7+</div>
+                    <div class="text-slate-500 font-semibold uppercase text-xs tracking-widest text-[10px]">Tahun Pengalaman TI</div>
+                </div>
+                <div class="p-8 bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 md:col-span-2">
+                    <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                        <i class="fas fa-user-circle text-primary"></i> Data Diri & Pendidikan
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-sm leading-relaxed">
+                        <div class="space-y-1">
+                            <p class="text-slate-500 uppercase tracking-wider text-[10px] font-bold">Alamat</p>
+                            <p class="font-medium">Madiun, Jawa Timur, Indonesia</p>
+                        </div>
+                        <div class="space-y-1">
+                            <p class="text-slate-500 uppercase tracking-wider text-[10px] font-bold">Pendidikan Terakhir</p>
+                            <p class="font-medium">S1 Teknik Informatika - Univ. Pamulang</p>
+                        </div>
+                        <div class="space-y-1">
+                            <p class="text-slate-500 uppercase tracking-wider text-[10px] font-bold">Tanggal Lahir</p>
+                            <p class="font-medium">17 Februari 1996</p>
+                        </div>
+                        <div class="space-y-1">
+                            <p class="text-slate-500 uppercase tracking-wider text-[10px] font-bold">Fokus Hobi</p>
+                            <p class="font-medium">Analisa Logic & AI Optimization</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-28 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-16 text-center underline decoration-primary decoration-4 underline-offset-8">Riwayat Karir</h2>
+            <div class="space-y-12">
+                <!-- Job 1 -->
+                <div class="relative pl-10 border-l-2 border-primary/30">
+                    <div class="absolute w-5 h-5 bg-primary rounded-full -left-[11px] top-1 border-4 border-slate-50 dark:border-slate-900"></div>
+                    <div class="mb-2 inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold rounded-full">2019 — Sekarang</div>
+                    <h3 class="text-2xl font-bold">PT Marstech Global</h3>
+                    <p class="text-primary mb-4 font-semibold text-sm italic">PIC Project Manager & Mobile Programmer</p>
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-slate-600 dark:text-slate-400 text-sm">
+                        <li class="flex items-start gap-2"><i class="fas fa-check-circle text-primary mt-1"></i> Manajemen Tim Programmer</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check-circle text-primary mt-1"></i> Analisa Bisnis Strategis Client</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check-circle text-primary mt-1"></i> Mobile App Development (Fullstack)</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check-circle text-primary mt-1"></i> Trainer Core Banking System</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check-circle text-primary mt-1"></i> Penyusunan Dokumen PRD</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check-circle text-primary mt-1"></i> Maintenance Infrastruktur Server</li>
+                    </ul>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="relative pl-10 border-l-2 border-slate-200 dark:border-slate-700">
+                    <div class="absolute w-5 h-5 bg-slate-300 dark:bg-slate-700 rounded-full -left-[11px] top-1 border-4 border-slate-50 dark:border-slate-900"></div>
+                    <div class="mb-2 inline-block px-3 py-1 bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold rounded-full">2018 — 2019</div>
+                    <h3 class="text-2xl font-bold text-slate-700 dark:text-slate-300">Wisno Griyakom</h3>
+                    <p class="text-slate-500 mb-4 font-semibold text-sm italic">Teknisi Jaringan & Infrastruktur</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-4 py-1.5 bg-slate-100 dark:bg-slate-800 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700">CCTV Systems</span>
+                        <span class="px-4 py-1.5 bg-slate-100 dark:bg-slate-800 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700">PABX Telephony</span>
+                        <span class="px-4 py-1.5 bg-slate-100 dark:bg-slate-800 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700">Network Maintenance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-28 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-16 underline decoration-primary decoration-4 underline-offset-8">Keahlian Utama</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="p-8 bg-white/5 rounded-2xl border border-white/10 hover:border-primary hover:bg-white/10 transition-all duration-300 group">
+                    <i class="fas fa-mobile-alt text-5xl text-primary mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h4 class="font-bold text-lg">Mobile Dev</h4>
+                    <p class="text-xs text-slate-400 mt-3 leading-relaxed">Penyusunan arsitektur & implementasi aplikasi mobile ujung-ke-ujung.</p>
+                </div>
+                <div class="p-8 bg-white/5 rounded-2xl border border-white/10 hover:border-primary hover:bg-white/10 transition-all duration-300 group">
+                    <i class="fas fa-tasks text-5xl text-primary mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h4 class="font-bold text-lg">Project PM</h4>
+                    <p class="text-xs text-slate-400 mt-3 leading-relaxed">Pengelolaan siklus proyek dari inisiasi hingga serah terima.</p>
+                </div>
+                <div class="p-8 bg-white/5 rounded-2xl border border-white/10 hover:border-primary hover:bg-white/10 transition-all duration-300 group">
+                    <i class="fas fa-clock text-5xl text-primary mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h4 class="font-bold text-lg">Scheduling</h4>
+                    <p class="text-xs text-slate-400 mt-3 leading-relaxed">Estimasi waktu akurat & manajemen tenggat waktu yang ketat.</p>
+                </div>
+                <div class="p-8 bg-white/5 rounded-2xl border border-white/10 hover:border-primary hover:bg-white/10 transition-all duration-300 group">
+                    <i class="fas fa-microchip text-5xl text-primary mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h4 class="font-bold text-lg">AI Integration</h4>
+                    <p class="text-xs text-slate-400 mt-3 leading-relaxed">Optimalisasi alur kerja coding menggunakan kecerdasan buatan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="text-center md:text-left">
+                <p class="font-bold text-2xl tracking-tighter text-primary">FERY FEBRIANTO</p>
+                <p class="text-sm text-slate-500 mt-1 font-medium">Project Manager & Professional Developer</p>
+            </div>
+            <div class="flex space-x-8 text-2xl">
+                <a href="mailto:feryehol@gmail.com" class="text-slate-400 hover:text-primary transition-colors" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/FeryEho" target="_blank" class="text-slate-400 hover:text-primary transition-colors" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://wa.me/6285892791204" target="_blank" class="text-slate-400 hover:text-green-500 transition-colors" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="text-center md:text-right">
+                <p class="text-xs text-slate-400">&copy; 2024 Fery Febrianto.</p>
+                <p class="text-[10px] text-slate-500 mt-1">Didesain dengan perhatian pada detail.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Logika Tema
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        
+        themeToggleBtn.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+        });
+
+        // Menangani navigasi aktif dan klik mulus
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+
+        // Fungsi scroll halus manual
+        function smoothScrollTo(targetId) {
+            const element = document.querySelector(targetId);
+            if (element) {
+                const offset = 72; // Tinggi navbar
+                const bodyRect = document.body.getBoundingClientRect().top;
+                const elementRect = element.getBoundingClientRect().top;
+                const elementPosition = elementRect - bodyRect;
+                const offsetPosition = elementPosition - offset;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+            // Tutup menu mobile
+            mobileMenu.classList.add('hidden');
+        }
+
+        // Event listener untuk semua link navigasi
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = this.getAttribute('href');
+                smoothScrollTo(target);
+            });
+        });
+
+        // Toggle Menu Mobile
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Deteksi status aktif saat scroll
+        function updateActiveNav() {
+            let current = "";
+            const scrollY = window.pageYOffset;
+
+            sections.forEach((section) => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                    current = section.getAttribute("id");
+                }
+            });
+
+            // Fallback jika di paling atas
+            if (scrollY < 100) current = "home";
+
+            navLinks.forEach((link) => {
+                link.classList.remove("active");
+                if (link.getAttribute("href") === `#${current}`) {
+                    link.classList.add("active");
+                }
+            });
+        }
+
+        window.addEventListener("scroll", updateActiveNav);
+        window.addEventListener("load", updateActiveNav);
+
+        // Animasi Muncul (Intersection Observer)
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
